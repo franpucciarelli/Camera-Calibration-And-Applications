@@ -180,4 +180,4 @@ $$
 
 ---
 
-*Anterior: [01. Modelo de Cámara Pinhole](01_pinhole_model.md) | Siguiente: [03. Estimación de Pose con POSIT](03_posit_pose_estimation.md)*
+*Anterior: [01. Modelo de Cámara Pinhole](01_pinhole_model.md) | Siguiente: [03. Estimación de Pose con POSIT](03_posit_estimation.md)*
