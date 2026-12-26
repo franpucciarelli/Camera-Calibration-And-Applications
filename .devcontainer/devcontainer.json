@@ -1,0 +1,31 @@
+{
+    "name":"Project Camera Calibration",
+
+    "dockerComposeFile":"docker-compose.yml",
+    "service":"app",
+    "workspaceFolder":"/workspace",
+
+    "customizations":{
+        "vscode":{
+            "extensions":[
+
+                // Soporte de lenguaje para Python.
+                "ms-python.python",
+                "ms-python.vscode-pylance",
+
+                // Entorno de Notebooks y Análisis de Datos.
+                "ms-toolsai.jupyter",
+                "ms-toolsai.datawrangler"
+            ],
+            "settings":{
+                "python.testing.pytestEnabled":true,
+                "python.testing.pytestArgs": ["tests"],
+                "python.analysis.extraPaths": ["./src"],
+                "python.autoComplete.extraPaths": ["./src"]
+            }
+        }
+    },
+
+    "postCreateCommand": "pip install --upgrade pip && pip install numpy pandas matplotlib seaborn pytest ipykernel opencv-python-headless"
+
+}
