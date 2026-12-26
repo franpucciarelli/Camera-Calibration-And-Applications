@@ -1,10 +1,8 @@
-version: '3.8'
-
 services:
-
   app:
     image: mcr.microsoft.com/devcontainers/python:3.13
     container_name: compilador_python_project_camera_calibration
     volumes:
-      - ..:/workspace
+      - ..:/workspace:cached
     command: sleep infinity
+    
